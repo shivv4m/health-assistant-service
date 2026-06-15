@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindHer AI Chatbot</title>
+    <!-- Tailwind CSS for layout utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+    <div class="flex flex-col h-[600px] w-full max-w-[420px] mx-auto luxury-glass-container luxury-text overflow-hidden">
+        
+        <!-- Header -->
+        <div class="luxury-header-gradient p-4 flex justify-between items-center border-b border-[var(--neutral-200)] pb-4 pt-5">
+            <div>
+                <h3 class="luxury-heading font-bold text-xl flex items-center gap-2">
+                    MindHer AI
+                    <span class="text-[10px] bg-[var(--primary-100)] text-[var(--primary-700)] px-2 py-0.5 rounded-full font-medium border border-[var(--primary-300)] shadow-sm">Beta</span>
+                </h3>
+                <p class="text-[var(--neutral-600)] text-xs mt-0.5">Women's Cognitive Health Assistant</p>
+            </div>
+        </div>
+
+        <!-- Chat Area -->
+        <div id="chat-messages" class="flex-1 overflow-y-auto p-4 space-y-4 luxury-bg flex flex-col">
+            <div id="empty-state" class="text-center text-[var(--neutral-600)] mt-10 animate-fade-in flex flex-col items-center">
+                <span class="material-icons opacity-30 text-5xl mb-3 text-[var(--primary-600)]">spa</span>
+                <p class="text-base luxury-heading">How can I support your cognitive health today?</p>
+            </div>
+            <!-- Messages will be injected here -->
+            <div id="loading-indicator" class="hidden flex gap-1.5 items-center text-[var(--primary-500)] ml-4 p-3 bg-[var(--neutral-50)] border border-[var(--neutral-200)] rounded-2xl rounded-bl-sm w-fit shadow-sm animate-fade-in">
+                <div class="loading-dots flex">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="p-4 bg-[var(--neutral-50)] border-t border-[var(--neutral-200)] relative z-10">
+            <div class="relative">
+                <input
+                    type="text"
+                    id="chat-input"
+                    placeholder="Ask about menopause, symptoms, or brain fog..."
+                    class="w-full luxury-input pl-5 pr-12 py-3.5 text-sm shadow-inner"
+                />
+                <button 
+                    id="send-button"
+                    class="absolute right-2 top-2 bottom-2 luxury-button text-white rounded-xl w-10 h-10 flex items-center justify-center transition-colors shadow-sm disabled:opacity-50"
+                >
+                    <span class="material-icons text-[18px]">send</span>
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/static/script.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Environments
+.env
+venv/
+env/
+.venv/
+
+# Database
+health_assistant.db
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
